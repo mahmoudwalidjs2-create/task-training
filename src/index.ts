@@ -46,3 +46,5 @@ app.use("/api", taskRouter);
 app.listen(ENV.PORT, () => {
   console.log(`✅ Example app listening on port ${ENV.PORT}`);
 });
+
+export { app };
