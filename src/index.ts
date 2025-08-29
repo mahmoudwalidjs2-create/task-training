@@ -8,6 +8,7 @@ import connectDB from "./config/db";
 import taskRouter from "./routes/route";
 
 const app = express();
+app.set("trust proxy", 1);
 
 connectDB();
 
